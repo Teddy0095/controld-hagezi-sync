@@ -2,7 +2,7 @@ name: Check and Sync HaGeZi to ControlD
 
 on:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '19 */2 * * *'
   workflow_dispatch:
     inputs:
       profile:
